@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+src/lltweaks/__init__.py
+src/lltweaks/__main__.py
+src/lltweaks/efi.py
+src/lltweaks/grub.py
+src/lltweaks/plymouth.py
+src/lltweaks/system.py
+src/lltweaks/window.py
+src/lltweaks.egg-info/PKG-INFO
+src/lltweaks.egg-info/SOURCES.txt
+src/lltweaks.egg-info/dependency_links.txt
+src/lltweaks.egg-info/entry_points.txt
+src/lltweaks.egg-info/requires.txt
+src/lltweaks.egg-info/top_level.txt
