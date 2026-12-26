@@ -3,6 +3,8 @@
 LLTweaks is a PySide6 desktop app for staged Linux boot configuration changes.
 System writes happen only after **Apply**. Before `pkexec` runs, LLTweaks opens one review window containing the full command batch; you can edit the commands or cancel.
 
+LLTweaks is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).
+
 ## Run from this checkout
 
 ```sh
