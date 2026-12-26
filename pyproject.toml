@@ -11,8 +11,10 @@ license = "GPL-3.0-or-later"
 dependencies = ["PySide6>=6.6"]
 
 [project.scripts]
-lltweaks = "main:main"
+lltweaks = "lltweaks.__main__:main"
 
 [tool.setuptools]
-packages = ["lltweaks"]
-py-modules = ["main"]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
